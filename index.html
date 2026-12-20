@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html data-page-node-id="TpRVUzSume5xjPOq6toFkZ" lang="zh-CN"><head data-page-node-id="22l5guZuelgybrSlRLNPyD">
+<meta data-page-node-id="vu3JPgf3k67qKYzUph3ltE" charset="UTF-8">
+<meta data-page-node-id="JS3z3BypJSMyKgYEBsDjgQ" name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title data-page-node-id="e8lDPybNNGfd6jXqWQnZSQ" data-pnid-children="etVVoYIBdQLGh9j1WQvXf3">栖光工作台 · 个人综合管理</title>
+<link data-page-node-id="9nZyRIhiYMU8gsZQM0VPwV" rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page-node-id="XMRpyXwC4GPVgW8HIHGynE">
+
+<!-- 背景装饰：山、海、云、太阳 -->
+<div data-page-node-id="8GoTG43OyrCH4J2OJWljJB" class="scene" aria-hidden="true">
+  <div data-page-node-id="akPfLN104RwcQDxOgBI7lk" class="sun"></div>
+  <div data-page-node-id="Sa3K2CsnxRWIZMdJ61CkZi" class="cloud cloud-1"></div>
+  <div data-page-node-id="gq5dptpJ1pxNXo99SWU8Gc" class="cloud cloud-2"></div>
+  <div data-page-node-id="rgj0QVAZ54FDEpvpnff3Uc" class="cloud cloud-3"></div>
+  <svg data-page-node-id="7HBKIH6LXFgtw9OABKFaVy" class="mountains" viewBox="0 0 1440 420" preserveAspectRatio="none">
+    <path data-page-node-id="McWG49vSpHSI98Zx4jCbUS" class="mtn mtn-back" d="M0,420 L0,250 L160,140 L300,235 L470,110 L640,240 L820,120 L1010,230 L1200,130 L1440,250 L1440,420 Z"></path>
+    <path data-page-node-id="miseDqAKS8t74LG44Y6ZyE" class="mtn mtn-front" d="M0,420 L0,310 L200,220 L380,310 L560,200 L760,320 L960,210 L1160,310 L1360,230 L1440,290 L1440,420 Z"></path>
+  </svg>
+  <svg data-page-node-id="lp9pMEtmBWrDgFDJJ5aHCi" class="sea" viewBox="0 0 1440 180" preserveAspectRatio="none">
+    <path data-page-node-id="FHMNob3P3xsGv0Q89E36ed" d="M0,60 Q180,30 360,60 T720,60 T1080,60 T1440,60 L1440,180 L0,180 Z"></path>
+    <path data-page-node-id="5rPJhYYL3VhKuQzRjVdK6V" class="wave" d="M0,90 Q180,60 360,90 T720,90 T1080,90 T1440,90 L1440,180 L0,180 Z"></path>
+  </svg>
+</div>
+
+<div data-page-node-id="AYBipOcvz0YqS19Be6QY9l" class="app" id="app">
+  <!-- 侧边栏 -->
+  <aside data-page-node-id="Cf6gDhNVGkIdnMjtXuIJlc" class="sidebar" id="sidebar">
+    <div data-page-node-id="gyTF9YTg9DnQPYZrWGmoxM" class="brand">
+      <div data-page-node-id="JstdyEKK3wEv5r5pbxJq2N" class="brand-logo">🌿</div>
+      <div data-page-node-id="ugAN8bspxSgs91N96nxQcb" class="brand-text"><b data-page-node-id="ZeSvIqGbUuyZvygz4hYWt4">11
+</b><small data-page-node-id="69SSM3ltiLQVxubaoQ5EEI">慢慢来，比较快</small></div>
+    </div>
+
+    <div data-page-node-id="CrMuZJdpMTH2YaFFX0MDHL" class="profile" id="profileCard">
+      <div data-page-node-id="2WWaI8Swcf8GgjIJdW0Q53" class="avatar" id="avatar">🙂</div>
+      <div data-page-node-id="fFHsWIbyZe53PsIsqEWhtp" class="profile-info">
+        <b data-page-node-id="sPC1RpaOTzi6bajKEnF9kB" id="profileName">朋友</b>
+        <small data-page-node-id="ddSmjSlcE1DCYjbnM3wWlS" id="profileDate">今天也要好好生活</small>
+      </div>
+    </div>
+
+    <nav data-page-node-id="AY7pCbzyTnyrPDqFkTEysN" class="nav" id="nav"></nav>
+
+    <div data-page-node-id="hv4Hd1pqXmFbgfp6Kq6LRS" class="sidebar-foot">
+      <button data-page-node-id="sgCwZdCiRv4a7EMFG5X6uD" class="mini-btn" id="btnSync" title="数据管理">☁️ 数据同步</button>
+    </div>
+  </aside>
+
+  <!-- 移动端顶栏 -->
+  <header data-page-node-id="IGd9NiFu45utzGFnCm1c9V" class="topbar" id="topbar">
+    <button data-page-node-id="QI4gnMJdLAE9LjMNDudzue" class="icon-btn" id="menuBtn">☰</button>
+    <div data-page-node-id="1mTwR4t9VB1mM8EGzJAbr2" class="topbar-title" id="topbarTitle">首页</div>
+    <button data-page-node-id="SQ0nvaemPDCkdME3ZrdbXC" class="icon-btn" id="topbarMsg" title="消息">🔔<span data-page-node-id="RxHRvKOllCFgjV3IW295cK" class="dot" id="msgDot"></span></button>
+  </header>
+
+  <!-- 主内容 -->
+  <main data-page-node-id="CJA6Gqtw2u3AtzyCvWzMXj" class="main" id="main">
+    <div data-page-node-id="N155o1jAe5Hk4azGFHih75" class="page" id="page"></div>
+  </main>
+</div>
+
+<!-- 遮罩 -->
+<div data-page-node-id="A0joCXFYIqFIWie6ks29S6" class="overlay" id="overlay"></div>
+
+<!-- 弹窗容器 -->
+<div data-page-node-id="pLWA4ShLhC9h7M98ppg56L" class="modal-root" id="modalRoot"></div>
+
+<!-- Toast -->
+<div data-page-node-id="LKGzJSwORfzD6ve4vdlYY2" class="toast-root" id="toastRoot"></div>
+
+<script src="assets/xlsx.full.min.js"></script>
+<script data-page-node-id="fwLAKuZoES8ECbQUjoaFub" src="assets/core.js"></script>
+<script data-page-node-id="bSjHMSWCmY2WbbSw4QdSXF" src="assets/engine.js"></script>
+<script data-page-node-id="r9QfqqYVnM9OLXvjWyEKXd" src="assets/views.js"></script>
+<script data-page-node-id="HUaqqf3d9Jtp2DhD6mVeS9" src="assets/forms.js"></script>
+<script data-page-node-id="CFUllJVuIr30pifdPNuw2T" src="assets/app.js"></script>
+
+
+</body></html>
